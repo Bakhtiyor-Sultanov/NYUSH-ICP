@@ -1,0 +1,7 @@
+id;name:courses
+101;Alice Wang:ICP,Calculus,Chinese
+102;Bob Li:ICP,GPS
+103;Chen Yu:Calculus,GPS,Writing
+104;Dana Kim:ICP,Calculus,GPS
+105;Eli Zhou:Chinese,Writing
+106;Fay Lin:ICP,Chinese,Calculus
